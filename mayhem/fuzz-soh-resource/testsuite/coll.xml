@@ -1,0 +1,1 @@
+<CollisionHeader MinBoundsX="-10" MinBoundsY="-10" MinBoundsZ="-10" MaxBoundsX="10" MaxBoundsY="10" MaxBoundsZ="10"><Vertex X="0" Y="0" Z="0"/><Vertex X="1" Y="0" Z="0"/><Vertex X="0" Y="0" Z="1"/><Polygon Type="0" VertexA="0" VertexB="1" VertexC="2" NormalX="0" NormalY="32767" NormalZ="0" Dist="0"/></CollisionHeader>

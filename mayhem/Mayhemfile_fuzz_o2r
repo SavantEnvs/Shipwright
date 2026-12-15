@@ -1,0 +1,11 @@
+project: savantenvs/Shipwright
+target: fuzz-o2r
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-o2r/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_o2r
+    libfuzzer: true
+    timeout: 5

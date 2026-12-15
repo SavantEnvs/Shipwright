@@ -1,0 +1,11 @@
+project: savantenvs/Shipwright
+target: fuzz-soh-resource
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-soh-resource/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_soh_resource
+    libfuzzer: true
+    timeout: 5
